@@ -1,2 +1,37 @@
 @import 'tailwindcss';
 @plugin '@tailwindcss/forms';
+
+:root {
+	font-family: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+	font-synthesis: none;
+	text-rendering: optimizeLegibility;
+	-webkit-font-smoothing: antialiased;
+	-moz-osx-font-smoothing: grayscale;
+	--font-body: 'Noto Sans KR', 'Apple SD Gothic Neo', 'Malgun Gothic', sans-serif;
+	--font-brand: 'Jua', 'Noto Sans KR', sans-serif;
+	--font-ui: 'Inter', 'Noto Sans KR', sans-serif;
+}
+
+html {
+	min-width: 360px;
+	background: #f7f9fc;
+}
+
+body {
+	min-width: 360px;
+	margin: 0;
+	color: #243e52;
+	font-family: var(--font-body);
+}
+
+button,
+input,
+textarea,
+select {
+	font: inherit;
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
