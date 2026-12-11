@@ -111,6 +111,41 @@
 		</section>
 	</main>
 
+	<section class="about" aria-labelledby="about-title">
+		<div class="about-copy">
+			<p class="about-eyebrow">ABOUT GRIMOONG</p>
+			<h2 id="about-title">그리뭉은 어떤 곳인가요?</h2>
+			<p class="about-description">
+				그리뭉은 서로 다른 관심사로 만든 웹 프로젝트를 한곳에서 소개하는 프로젝트 허브입니다.
+				뉴스와 콘텐츠, 일상과 취향, 이미지 도구처럼 각기 다른 주제의 프로젝트를 둘러보고
+				필요한 서비스를 찾아갈 수 있습니다.
+			</p>
+		</div>
+		<div class="about-details">
+			<article class="about-item">
+				<span class="about-number">01</span>
+				<div>
+					<h3>관심사별 프로젝트</h3>
+					<p>뉴스·콘텐츠, 일상·취향, 이미지·유틸 분야의 프로젝트를 모아 소개합니다.</p>
+				</div>
+			</article>
+			<article class="about-item">
+				<span class="about-number">02</span>
+				<div>
+					<h3>각 프로젝트의 고유한 목적</h3>
+					<p>프로젝트마다 별도의 사이트에서 운영되며, 제공하는 기능과 안내는 해당 프로젝트 페이지에서 확인할 수 있습니다.</p>
+				</div>
+			</article>
+			<article class="about-item">
+				<span class="about-number">03</span>
+				<div>
+					<h3>운영 및 문의</h3>
+					<p>그리뭉이 운영하며, 사이트와 프로젝트에 관한 의견은 <a href="mailto:issue@grimoong.com">issue@grimoong.com</a>으로 보내주세요.</p>
+				</div>
+			</article>
+		</div>
+	</section>
+
 	<SiteFooter />
 </div>
 
@@ -128,7 +163,7 @@
 	.filters { display: flex; flex-wrap: wrap; gap: 8px; }
 	.filters button { padding: 10px 18px; border: 0; border-radius: 10px; background: #fff; color: #647d90; font-size: 13px; font-weight: 500; line-height: 20px; cursor: pointer; transition: background-color 140ms ease, color 140ms ease; }
 	.filters button.chosen { background: #243e52; color: #fff; }
-	.project-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+	.project-grid { width: min(100%, 1080px); align-self: center; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
 	.project-card { overflow: hidden; min-width: 0; border: 1px solid #d8ddea; border-radius: 26px; background: #fafafd; }
 	.thumbnail { height: 225px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; color: #647086; font-size: 11px; line-height: 18px; }
 	.thumbnail.blue { background: #eaf0f8; }
@@ -141,11 +176,26 @@
 	.arrow img { width: 18px; height: 18px; }
 	.domain { overflow: hidden; color: #626d83; font: 11px/17px var(--font-ui); text-overflow: ellipsis; white-space: nowrap; }
 	.empty-state { grid-column: 1 / -1; margin: 0; padding: 64px 0; color: #647d90; text-align: center; }
+	.about { display: grid; grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr); gap: 64px; margin: 0 max(6.94vw, 32px) 88px; padding: 48px; border: 1px solid #d8e5ee; border-radius: 24px; background: #fff; }
+	.about-copy { align-self: start; }
+	.about-eyebrow { margin: 0 0 12px; color: #137eb1; font: 600 11px/18px var(--font-ui); letter-spacing: 1.1px; }
+	.about h2 { margin: 0 0 16px; color: #243e52; font-size: 27px; font-weight: 700; line-height: 1.4; letter-spacing: -0.8px; }
+	.about-description { margin: 0; color: #647d90; font-size: 14px; line-height: 1.9; word-break: keep-all; }
+	.about-details { display: flex; flex-direction: column; }
+	.about-item { display: grid; grid-template-columns: 36px 1fr; gap: 14px; padding: 18px 0; border-bottom: 1px solid #e8eef3; }
+	.about-item:first-child { padding-top: 0; }
+	.about-item:last-child { padding-bottom: 0; border-bottom: 0; }
+	.about-number { color: #137eb1; font: 500 12px/22px var(--font-ui); }
+	.about-item h3 { margin: 0 0 5px; color: #243e52; font-size: 14px; font-weight: 600; line-height: 1.6; }
+	.about-item p { margin: 0; color: #647d90; font-size: 13px; line-height: 1.75; word-break: keep-all; }
+	.about-item a { color: #137eb1; text-decoration: underline; text-underline-offset: 3px; }
 	@media (max-width: 760px) {
 		.hero { gap: 18px; padding: 54px 20px 40px; }
 		h1 { font-size: clamp(30px, 7vw, 42px); letter-spacing: -1.2px; }
 		.search-box { height: 54px; }
 		.directory { gap: 18px; padding: 0 20px 48px; }
+		.about { grid-template-columns: 1fr; gap: 30px; margin: 0 20px 56px; padding: 30px 24px; border-radius: 20px; }
+		.about h2 { font-size: 24px; }
 		.filters { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 2px; }
 		.filters button { flex: 0 0 auto; padding: 9px 14px; }
 		.project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
